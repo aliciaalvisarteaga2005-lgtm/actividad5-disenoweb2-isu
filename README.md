@@ -106,4 +106,4 @@ La aplicación promueve la organización de actividades y el uso de herramientas
 
 ## 10. Repositorio
 
-https://github.com/aliciaalvisarteaga2005-lgtm/actividad5-disenoweb2
+https://github.com/aliciaalvisarteaga2005-lgtm/actividad5-disenoweb2-isu
